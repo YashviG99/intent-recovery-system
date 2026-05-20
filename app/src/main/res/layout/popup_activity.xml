@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#CC060914"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:background="@drawable/bg_popup">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AI FOCUS GUARD"
+            android:textColor="@color/cyan"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+
+        <TextView
+            android:id="@+id/txtTask"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You were focusing on DSA"
+            android:textColor="@color/white_text"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:layout_marginTop="18dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Instagram distracted you. Return back to your task?"
+            android:textColor="@color/gray_text"
+            android:textSize="15sp"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnContinue"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Continue Focus"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:background="@drawable/bg_button"
+            android:layout_marginTop="30dp"/>
+
+        <Button
+            android:id="@+id/btnIgnore"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Ignore"
+            android:textColor="@color/white_text"
+            android:backgroundTint="#1E293B"
+            android:layout_marginTop="14dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>
